@@ -1,0 +1,10 @@
+# Terraform state files (sensitive data hoti hai)
+terraform.tfstate
+terraform.tfstate.backup
+
+# Terraform cache
+.terraform/
+.terraform.lock.hcl
+
+# Variables (sensitive values)
+terraform.tfvars
